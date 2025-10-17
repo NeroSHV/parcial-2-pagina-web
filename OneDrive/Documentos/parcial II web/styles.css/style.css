@@ -1,0 +1,405 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #efeeee; /* negro de fondo */
+  color: rgb(247, 238, 238);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #25cfcc; /* negro */
+}
+
+
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  color: white; display: flex;
+  text-decoration: none;
+  font-weight: 200px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #00a8e8; /* azul Disney */
+}
+
+
+/*2*/
+.banner {
+  
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgb(241, 228, 228);
+  padding: 0 20px;
+}
+
+.banner-content {
+background-size: cover;
+ height: 120px;
+ width: 150;
+display: flex;
+ justify-content: center;
+   background-size: cover;
+}
+
+.banner-content h1 {
+  font-size: 44px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px #000;
+}
+
+
+
+.banner-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 6px #000;
+}
+
+.buttons .btn {
+  padding: 15px 40px;
+  margin: 0 10px;
+  font-size: 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+.primary-btn {
+  background-color: #0070e0;
+  color: white;
+}
+
+.primary-btn:hover {
+  background-color: #005bb5;
+}
+
+.secondary-btn {
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #0070e0;
+}
+
+.secondary-btn:hover {
+  background-color: white;
+}
+
+/*3*/
+.cards-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+  background-color: #000;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  text-align: center;
+  color: white;
+}
+
+.card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.card h2 {
+  padding: 15px 0;
+  font-size: 20px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/*4   4cartas amarillas*/
+.highlight-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #7a42f4;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.highlight-card {
+  background-color: #f7e135;
+  width: 250px;
+  border-radius: 3px;
+  overflow: hidden;
+  color: #000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: scale(1.05);
+}
+
+.highlight-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.highlight-card h3 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.highlight-card p {
+  padding: 0 10px 15px;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.highlight-card a {
+  margin: 10px auto 20px;
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 20px;
+  width: fit-content;
+}
+
+.highlight-card a:hover {
+  background-color: #333;
+}
+
+/*5   3cartas azules*/
+.explore-disney {
+  background-color: #1f599a;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.explore-card {
+  background-color: #003b8b;
+  color: white;
+  width: 280px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.explore-card:hover {
+  transform: scale(1.05);
+}
+
+.explore-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.explore-text {
+  padding: 15px;
+}
+
+.explore-text h4 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.explore-text p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/*coming soon*/
+.coming-soon {
+  padding: 60px 20px;
+  background-color: #fff;
+  text-align: center;
+  color: #111;
+}
+
+.coming-soon h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.movie-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.movie-card {
+  background-color: #f5f5f5;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 15px 10px 5px;
+  font-size: 18px;
+}
+
+.movie-card p {
+  margin: 0 10px 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+/*6  disneyland*/
+.disney-parks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.park-card {
+  width: 500px;
+  height: 260px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.park-card:hover {
+  transform: scale(1.03);
+}
+
+.park-content {
+  position: absolute;
+  bottom: 14px;
+  left: 10px;
+  color: white;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.park-content h3 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.park-content p {
+  font-size: 100px;
+}
+
+.park-card p {
+  padding: 0 10px 15px;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.park-card a {
+  margin: 5px auto 10px;
+  padding: 10px 20px;
+  background-color: #f0e2e2;
+  color: #e7dddd;
+  text-decoration: none;
+  font-weight: 100;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+.park-card:hover a {
+  background-color: #333;
+}
+
+
+/*catalogo*/
+.final-banner {
+  padding: 50px 20px;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+}
+
+.final-card {
+  width: 90%;
+  max-width: 1000px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(33, 25, 25, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.final-card:hover {
+  transform: scale(1.02);
+}
+
+.final-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+
+
+
+/*final*/
+.footer {
+  background-color: #ebe3e3;
+  padding: 20px 50px;
+  text-align: center;
+  color: rgb(227, 224, 224);
+  border-top: 1px solid #0c0505;
+  margin-top: 40px;
+}
+
+.footer-logo {
+  height: 40px;
+  margin-bottom: 10px;
+}
